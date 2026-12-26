@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinted-kostencalculator: totaal van de koper en artikelprijs, 26 landen</title>
+<meta name="description" content="Vul een artikelprijs in en zie de Vinted-kosten en het totaal van de koper. Of vul het totaal in dat de koper wil betalen en zie de artikelprijs. Voor 26 landen.">
+<link rel="canonical" href="https://disable-0001.github.io/vinted-fee-calculator/nl/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/vinted-fee-calculator/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/vinted-fee-calculator/fr/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/vinted-fee-calculator/de/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/vinted-fee-calculator/it/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/vinted-fee-calculator/es/">
+<link rel="alternate" hreflang="nl" href="https://disable-0001.github.io/vinted-fee-calculator/nl/">
+<link rel="alternate" hreflang="pl" href="https://disable-0001.github.io/vinted-fee-calculator/pl/">
+<link rel="alternate" hreflang="pt" href="https://disable-0001.github.io/vinted-fee-calculator/pt/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/vinted-fee-calculator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Vinted-kostencalculator: totaal van de koper en artikelprijs, 26 landen","url":"https://disable-0001.github.io/vinted-fee-calculator/nl/","description":"Vul een artikelprijs in en zie de Vinted-kosten en het totaal van de koper. Of vul het totaal in dat de koper wil betalen en zie de artikelprijs. Voor 26 landen.","inLanguage":"nl","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"RestocksAIO","url":"https://restock.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Rekent Vinted kosten aan de verkoper?","acceptedAnswer":{"@type":"Answer","text":"Nee. Plaatsen en verkopen is gratis voor particulieren. De volledige artikelprijs komt op je Vinted-saldo."}},{"@type":"Question","name":"Kan de koper de Vinted-kosten vermijden?","acceptedAnswer":{"@type":"Answer","text":"Nee. Vinted noemt het een verplichte platformvergoeding, en de koper betaalt die bij het afrekenen."}},{"@type":"Question","name":"Hoe reageer ik op een bod met een totaalprijs?","acceptedAnswer":{"@type":"Answer","text":"Kies in het formulier het totaal van de koper en vul het bedrag in. Wil een koper in Nederland in totaal € 50 betalen zonder verzending, dan is de artikelprijs € 46,95."}},{"@type":"Question","name":"Wie betaalt de verzending?","acceptedAnswer":{"@type":"Answer","text":"De koper. De kosten hangen af van het formaat van het pakket en de twee landen. Vinted toont ze bij het afrekenen."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <a href="../de/" lang="de" hreflang="de">Deutsch</a> <a href="../it/" lang="it" hreflang="it">Italiano</a> <a href="../es/" lang="es" hreflang="es">Español</a> <b>Nederlands</b> <a href="../pl/" lang="pl" hreflang="pl">Polski</a> <a href="../pt/" lang="pt" hreflang="pt">Português</a></nav>
+<main>
+<h1>Wat betaalt de koper op Vinted en wat krijg ik?</h1>
+<p>Een particuliere verkoper betaalt op Vinted geen kosten en krijgt de volledige artikelprijs. De koper betaalt de artikelprijs, de Vinted-kosten en de verzending. In eurolanden is dat meestal 5% plus € 0,70, in het Verenigd Koninkrijk 3% tot 8% plus £ 0,30 tot £ 0,80.</p>
+<form id="f" onsubmit="return false">
+<label class="wide">Wat weet je?<select name="mode"><option value="price">De artikelprijs</option><option value="total">Het totaal dat de koper wil betalen</option></select></label>
+<label><span id="amountLabel">Artikelprijs</span><input name="amount" inputmode="decimal" value="20"></label>
+<label>Land van de koper<select name="country"><option value="BE">België</option><option value="DK">Denemarken</option><option value="DE">Duitsland</option><option value="EE">Estland</option><option value="FI">Finland</option><option value="FR">Frankrijk</option><option value="GR">Griekenland</option><option value="HU">Hongarije</option><option value="IE">Ierland</option><option value="IT">Italië</option><option value="HR">Kroatië</option><option value="LV">Letland</option><option value="LT">Litouwen</option><option value="LU">Luxemburg</option><option value="NL" selected>Nederland</option><option value="AT">Oostenrijk</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="RO">Roemenië</option><option value="SI">Slovenië</option><option value="SK">Slowakije</option><option value="ES">Spanje</option><option value="CZ">Tsjechië</option><option value="GB">Verenigd Koninkrijk</option><option value="US">Verenigde Staten</option><option value="SE">Zweden</option></select></label>
+<label>Verzending (optioneel)<input name="ship" inputmode="decimal" value=""></label>
+<label>Wat jij voor het artikel betaalde (optioneel)<input name="cost" inputmode="decimal" value=""></label>
+</form>
+<dl id="out" aria-live="polite"></dl>
+<p class="note">Volgens Vinted kunnen de kosten verschillen per artikel, bestelwaarde en soort bestelling. Het exacte bedrag staat bij het afrekenen. Bij een land met een bandbreedte rekent de omgekeerde berekening met de hoogste kosten.</p>
+<h2>Waarom een goedkoop artikel duur lijkt voor de koper</h2>
+<p>Het vaste bedrag weegt zwaarder bij een lage prijs. De cijfers gelden voor een euroland met 5% plus € 0,70, zonder verzending. Bij meerdere goedkope artikelen telt het vaste bedrag in een bundel maar één keer.</p>
+<div class="scroll"><table><tr><th>Artikelprijs</th><th class="h">Vinted-kosten</th><th class="h">Koper betaalt</th><th class="h">Kosten in % van de prijs</th></tr><tr><td>€ 5</td><td class="n">€ 0,95</td><td class="n">€ 5,95</td><td class="n">19%</td></tr><tr><td>€ 10</td><td class="n">€ 1,20</td><td class="n">€ 11,20</td><td class="n">12%</td></tr><tr><td>€ 20</td><td class="n">€ 1,70</td><td class="n">€ 21,70</td><td class="n">8,5%</td></tr><tr><td>€ 50</td><td class="n">€ 3,20</td><td class="n">€ 53,20</td><td class="n">6,4%</td></tr><tr><td>€ 100</td><td class="n">€ 5,70</td><td class="n">€ 105,70</td><td class="n">5,7%</td></tr><tr><td>€ 200</td><td class="n">€ 10,70</td><td class="n">€ 210,70</td><td class="n">5,4%</td></tr></table></div>
+<h2>Vinted-kosten per land</h2>
+<p>We lazen de helppagina van elke Vinted-site op 26 december 2026. Elke landnaam linkt naar die pagina.</p>
+<div class="scroll"><table><tr><th>Land van de koper</th><th class="h">Gebruikelijke kosten</th></tr><tr><td><a href="https://www.vinted.be/help/342">België</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.dk/help/342">Denemarken</a></td><td class="n">5% + DKK 5</td></tr><tr><td><a href="https://www.vinted.de/help/342">Duitsland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.ee/help/342">Estland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.fi/help/342">Finland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.fr/help/342">Frankrijk</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.gr/help/342">Griekenland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.hu/help/342">Hongarije</a></td><td class="n">5% + HUF 280</td></tr><tr><td><a href="https://www.vinted.ie/help/342">Ierland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.it/help/342">Italië</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.hr/help/342">Kroatië</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.lv/help/342">Letland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.lt/help/342">Litouwen</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.lu/help/342">Luxemburg</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.nl/help/342">Nederland</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.at/help/342">Oostenrijk</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.pl/help/342">Polen</a></td><td class="n">5% + PLN 2,90</td></tr><tr><td><a href="https://www.vinted.pt/help/342">Portugal</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.ro/help/342">Roemenië</a></td><td class="n">5% + RON 3,50</td></tr><tr><td><a href="https://www.vinted.si/help/342">Slovenië</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.sk/help/342">Slowakije</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.es/help/342">Spanje</a></td><td class="n">5% + € 0,70</td></tr><tr><td><a href="https://www.vinted.cz/help/342">Tsjechië</a></td><td class="n">5% + CZK 8</td></tr><tr><td><a href="https://www.vinted.co.uk/help/342">Verenigd Koninkrijk</a></td><td class="n">3% – 8% + £ 0,30 – £ 0,80</td></tr><tr><td><a href="https://www.vinted.com/help/342">Verenigde Staten</a></td><td class="n">5% + US$ 0,70</td></tr><tr><td><a href="https://www.vinted.se/help/342">Zweden</a></td><td class="n">5% + SEK 7,50</td></tr></table></div>
+<h2>Vragen</h2>
+<h3>Rekent Vinted kosten aan de verkoper?</h3>
+<p>Nee. Plaatsen en verkopen is gratis voor particulieren. De volledige artikelprijs komt op je Vinted-saldo.</p>
+<h3>Kan de koper de Vinted-kosten vermijden?</h3>
+<p>Nee. Vinted noemt het een verplichte platformvergoeding, en de koper betaalt die bij het afrekenen.</p>
+<h3>Hoe reageer ik op een bod met een totaalprijs?</h3>
+<p>Kies in het formulier het totaal van de koper en vul het bedrag in. Wil een koper in Nederland in totaal € 50 betalen zonder verzending, dan is de artikelprijs € 46,95.</p>
+<h3>Wie betaalt de verzending?</h3>
+<p>De koper. De kosten hangen af van het formaat van het pakket en de twee landen. Vinted toont ze bij het afrekenen.</p>
+<ul><li><a href="https://restock.gg/nl/tools/vinted-fee-calculator">Vinted-kostencalculator op restock.gg</a></li><li><a href="https://restock.gg/nl/tools/marketplace-fee-index">Verkoopkosten van sneakermarktplaatsen in zeven landen</a></li><li><a href="https://restock.gg/nl/platforms/vinted">Zo werkt RestocksAIO met Vinted</a></li><li><a href="https://github.com/disable-0001/reseller-inventory-tracker">Gratis voorraad- en winstspreadsheet voor resellers</a></li><li><a href="https://github.com/disable-0001/vinted-fee-calculator/blob/main/vinted-fees.csv">Alle kosten als CSV-bestand</a></li></ul>
+</main>
+<footer><p>Gemaakt door <a href="https://restock.gg/nl/">RestocksAIO</a>, software voor resellers. Deze pagina hoort niet bij Vinted en is niet door Vinted gecontroleerd. <a href="https://github.com/disable-0001/vinted-fee-calculator">GitHub</a></p></footer>
+<script type="module">
+import { FEES, fee, priceFor } from "../fees.js";
+const f = document.getElementById("f"), out = document.getElementById("out"), w = {"price":"Artikelprijs","fee":"Vinted-kosten","total":"Koper betaalt, zonder verzending","totalShip":"Koper betaalt, met verzending","you":"Jij krijgt","profit":"Jouw winst","low":"Het totaal dekt de kosten en de verzending niet"}, labels = {"price":"Artikelprijs","total":"Totaal van de koper"};
+const num = (x) => Number(x.replace(/\s/g, "").replace(/[.,](?=\d{3}(\D|$))/g, "").replace(",", "."));
+function show() {
+  const c = f.country.value, money = (x) => new Intl.NumberFormat("nl", { style: "currency", currency: FEES[c].cur }).format(x), two = (a) => a[0] === a[1] ? money(a[0]) : money(a[0]) + " – " + money(a[1]);
+  const amount = num(f.amount.value), ship = num(f.ship.value), cost = num(f.cost.value);
+  document.getElementById("amountLabel").textContent = labels[f.mode.value];
+  if (!(amount > 0) || !(ship >= 0) || !(cost >= 0)) return out.replaceChildren();
+  const price = f.mode.value === "price" ? amount : priceFor(amount, c, ship);
+  const rows = price > 0 ? [[w.price, money(price)], [w.fee, two(fee(price, c))], [ship ? w.totalShip : w.total, two(fee(price, c).map((x) => price + x + ship))], [w.you, money(price)]] : [[w.low, ""]];
+  if (cost && price > 0) rows.push([w.profit, money(price - cost)]);
+  out.replaceChildren(...rows.flatMap(([a, b]) => { const dt = document.createElement("dt"), dd = document.createElement("dd"); dt.textContent = a; dd.textContent = b; return [dt, dd]; }));
+}
+f.addEventListener("input", show); show();
+</script>
+</body>
+</html>

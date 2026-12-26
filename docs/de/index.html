@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinted-Gebührenrechner: Käufer-Gesamtpreis und Verkaufspreis, 26 Länder</title>
+<meta name="description" content="Artikelpreis eingeben und Vinted-Gebühr und Gesamtpreis sehen. Oder den Gesamtpreis eingeben, den der Käufer zahlen will, und den Artikelpreis sehen. Für 26 Länder.">
+<link rel="canonical" href="https://disable-0001.github.io/vinted-fee-calculator/de/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/vinted-fee-calculator/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/vinted-fee-calculator/fr/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/vinted-fee-calculator/de/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/vinted-fee-calculator/it/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/vinted-fee-calculator/es/">
+<link rel="alternate" hreflang="nl" href="https://disable-0001.github.io/vinted-fee-calculator/nl/">
+<link rel="alternate" hreflang="pl" href="https://disable-0001.github.io/vinted-fee-calculator/pl/">
+<link rel="alternate" hreflang="pt" href="https://disable-0001.github.io/vinted-fee-calculator/pt/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/vinted-fee-calculator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Vinted-Gebührenrechner: Käufer-Gesamtpreis und Verkaufspreis, 26 Länder","url":"https://disable-0001.github.io/vinted-fee-calculator/de/","description":"Artikelpreis eingeben und Vinted-Gebühr und Gesamtpreis sehen. Oder den Gesamtpreis eingeben, den der Käufer zahlen will, und den Artikelpreis sehen. Für 26 Länder.","inLanguage":"de","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"RestocksAIO","url":"https://restock.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Nimmt Vinted eine Gebühr vom Verkäufer?","acceptedAnswer":{"@type":"Answer","text":"Nein. Einstellen und Verkaufen ist für Privatverkäufer kostenlos. Der volle Artikelpreis landet auf deinem Vinted-Guthaben."}},{"@type":"Question","name":"Kann der Käufer die Vinted-Gebühr umgehen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Vinted nennt sie eine verpflichtende Plattformgebühr, und der Käufer zahlt sie an der Kasse."}},{"@type":"Question","name":"Wie antworte ich auf ein Angebot mit Gesamtpreis?","acceptedAnswer":{"@type":"Answer","text":"Wähle im Formular den Gesamtpreis des Käufers und gib den Betrag ein. Will ein Käufer in Deutschland insgesamt 50 € ohne Versand zahlen, ist der Artikelpreis 46,95 €."}},{"@type":"Question","name":"Wer zahlt den Versand?","acceptedAnswer":{"@type":"Answer","text":"Der Käufer. Die Kosten hängen von der Paketgröße und den beiden Ländern ab. Vinted zeigt sie an der Kasse."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <b>Deutsch</b> <a href="../it/" lang="it" hreflang="it">Italiano</a> <a href="../es/" lang="es" hreflang="es">Español</a> <a href="../nl/" lang="nl" hreflang="nl">Nederlands</a> <a href="../pl/" lang="pl" hreflang="pl">Polski</a> <a href="../pt/" lang="pt" hreflang="pt">Português</a></nav>
+<main>
+<h1>Was zahlt der Käufer bei Vinted, und was bekomme ich?</h1>
+<p>Private Verkäufer zahlen bei Vinted keine Gebühr und bekommen den vollen Artikelpreis. Der Käufer zahlt Artikelpreis, Vinted-Gebühr und Versand. In Euro-Ländern sind es meist 5 % plus 0,70 €, in Großbritannien 3 % bis 8 % plus 0,30 £ bis 0,80 £.</p>
+<form id="f" onsubmit="return false">
+<label class="wide">Was weißt du?<select name="mode"><option value="price">Den Artikelpreis</option><option value="total">Den Gesamtpreis, den der Käufer zahlen will</option></select></label>
+<label><span id="amountLabel">Artikelpreis</span><input name="amount" inputmode="decimal" value="20"></label>
+<label>Land des Käufers<select name="country"><option value="BE">Belgien</option><option value="DK">Dänemark</option><option value="DE" selected>Deutschland</option><option value="EE">Estland</option><option value="FI">Finnland</option><option value="FR">Frankreich</option><option value="GR">Griechenland</option><option value="IE">Irland</option><option value="IT">Italien</option><option value="HR">Kroatien</option><option value="LV">Lettland</option><option value="LT">Litauen</option><option value="LU">Luxemburg</option><option value="NL">Niederlande</option><option value="AT">Österreich</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="RO">Rumänien</option><option value="SE">Schweden</option><option value="SK">Slowakei</option><option value="SI">Slowenien</option><option value="ES">Spanien</option><option value="CZ">Tschechien</option><option value="HU">Ungarn</option><option value="US">Vereinigte Staaten</option><option value="GB">Vereinigtes Königreich</option></select></label>
+<label>Versand (optional)<input name="ship" inputmode="decimal" value=""></label>
+<label>Dein Einkaufspreis (optional)<input name="cost" inputmode="decimal" value=""></label>
+</form>
+<dl id="out" aria-live="polite"></dl>
+<p class="note">Laut Vinted kann die Gebühr je nach Artikel, Bestellwert und Art der Bestellung abweichen. Den genauen Betrag zeigt die Kasse. Bei Ländern mit einer Spanne nimmt die Rückrechnung die höchste Gebühr.</p>
+<h2>Warum billige Artikel dem Käufer teuer vorkommen</h2>
+<p>Der Festbetrag wiegt bei kleinen Preisen schwerer. Die Zahlen gelten für ein Euro-Land mit 5 % plus 0,70 €, ohne Versand. Bei mehreren günstigen Artikeln fällt der Festbetrag im Bundle nur einmal an.</p>
+<div class="scroll"><table><tr><th>Artikelpreis</th><th class="h">Vinted-Gebühr</th><th class="h">Käufer zahlt</th><th class="h">Gebühr in % vom Preis</th></tr><tr><td>5 €</td><td class="n">0,95 €</td><td class="n">5,95 €</td><td class="n">19 %</td></tr><tr><td>10 €</td><td class="n">1,20 €</td><td class="n">11,20 €</td><td class="n">12 %</td></tr><tr><td>20 €</td><td class="n">1,70 €</td><td class="n">21,70 €</td><td class="n">8,5 %</td></tr><tr><td>50 €</td><td class="n">3,20 €</td><td class="n">53,20 €</td><td class="n">6,4 %</td></tr><tr><td>100 €</td><td class="n">5,70 €</td><td class="n">105,70 €</td><td class="n">5,7 %</td></tr><tr><td>200 €</td><td class="n">10,70 €</td><td class="n">210,70 €</td><td class="n">5,4 %</td></tr></table></div>
+<h2>Vinted-Gebühr nach Land</h2>
+<p>Wir haben am 26. Dezember 2026 die Hilfeseite jeder Vinted-Website gelesen. Jeder Ländername führt zu dieser Seite.</p>
+<div class="scroll"><table><tr><th>Land des Käufers</th><th class="h">Übliche Gebühr</th></tr><tr><td><a href="https://www.vinted.be/help/342">Belgien</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.dk/help/342">Dänemark</a></td><td class="n">5 % + 5 DKK</td></tr><tr><td><a href="https://www.vinted.de/help/342">Deutschland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.ee/help/342">Estland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.fi/help/342">Finnland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.fr/help/342">Frankreich</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.gr/help/342">Griechenland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.ie/help/342">Irland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.it/help/342">Italien</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.hr/help/342">Kroatien</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.lv/help/342">Lettland</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.lt/help/342">Litauen</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.lu/help/342">Luxemburg</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.nl/help/342">Niederlande</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.at/help/342">Österreich</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.pl/help/342">Polen</a></td><td class="n">5 % + 2,90 PLN</td></tr><tr><td><a href="https://www.vinted.pt/help/342">Portugal</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.ro/help/342">Rumänien</a></td><td class="n">5 % + 3,50 RON</td></tr><tr><td><a href="https://www.vinted.se/help/342">Schweden</a></td><td class="n">5 % + 7,50 SEK</td></tr><tr><td><a href="https://www.vinted.sk/help/342">Slowakei</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.si/help/342">Slowenien</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.es/help/342">Spanien</a></td><td class="n">5 % + 0,70 €</td></tr><tr><td><a href="https://www.vinted.cz/help/342">Tschechien</a></td><td class="n">5 % + 8 CZK</td></tr><tr><td><a href="https://www.vinted.hu/help/342">Ungarn</a></td><td class="n">5 % + 280 HUF</td></tr><tr><td><a href="https://www.vinted.com/help/342">Vereinigte Staaten</a></td><td class="n">5 % + 0,70 $</td></tr><tr><td><a href="https://www.vinted.co.uk/help/342">Vereinigtes Königreich</a></td><td class="n">3 % – 8 % + 0,30 £ – 0,80 £</td></tr></table></div>
+<h2>Fragen</h2>
+<h3>Nimmt Vinted eine Gebühr vom Verkäufer?</h3>
+<p>Nein. Einstellen und Verkaufen ist für Privatverkäufer kostenlos. Der volle Artikelpreis landet auf deinem Vinted-Guthaben.</p>
+<h3>Kann der Käufer die Vinted-Gebühr umgehen?</h3>
+<p>Nein. Vinted nennt sie eine verpflichtende Plattformgebühr, und der Käufer zahlt sie an der Kasse.</p>
+<h3>Wie antworte ich auf ein Angebot mit Gesamtpreis?</h3>
+<p>Wähle im Formular den Gesamtpreis des Käufers und gib den Betrag ein. Will ein Käufer in Deutschland insgesamt 50 € ohne Versand zahlen, ist der Artikelpreis 46,95 €.</p>
+<h3>Wer zahlt den Versand?</h3>
+<p>Der Käufer. Die Kosten hängen von der Paketgröße und den beiden Ländern ab. Vinted zeigt sie an der Kasse.</p>
+<ul><li><a href="https://restock.gg/de/tools/vinted-fee-calculator">Vinted-Gebührenrechner auf restock.gg</a></li><li><a href="https://restock.gg/de/tools/marketplace-fee-index">Verkaufsgebühren von Sneaker-Marktplätzen in sieben Ländern</a></li><li><a href="https://restock.gg/de/platforms/vinted">So arbeitet RestocksAIO mit Vinted</a></li><li><a href="https://github.com/disable-0001/reseller-inventory-tracker/blob/main/README.de.md">Kostenlose Bestands- und Gewinntabelle für Reseller</a></li><li><a href="https://github.com/disable-0001/vinted-fee-calculator/blob/main/vinted-fees.csv">Alle Gebühren als CSV-Datei</a></li></ul>
+</main>
+<footer><p>Von <a href="https://restock.gg/de/">RestocksAIO</a>, Software für Reseller. Diese Seite gehört nicht zu Vinted und wurde nicht von Vinted geprüft. <a href="https://github.com/disable-0001/vinted-fee-calculator">GitHub</a></p></footer>
+<script type="module">
+import { FEES, fee, priceFor } from "../fees.js";
+const f = document.getElementById("f"), out = document.getElementById("out"), w = {"price":"Artikelpreis","fee":"Vinted-Gebühr","total":"Käufer zahlt, ohne Versand","totalShip":"Käufer zahlt, mit Versand","you":"Du bekommst","profit":"Dein Gewinn","low":"Der Gesamtpreis deckt Gebühr und Versand nicht"}, labels = {"price":"Artikelpreis","total":"Gesamtpreis des Käufers"};
+const num = (x) => Number(x.replace(/\s/g, "").replace(/[.,](?=\d{3}(\D|$))/g, "").replace(",", "."));
+function show() {
+  const c = f.country.value, money = (x) => new Intl.NumberFormat("de", { style: "currency", currency: FEES[c].cur }).format(x), two = (a) => a[0] === a[1] ? money(a[0]) : money(a[0]) + " – " + money(a[1]);
+  const amount = num(f.amount.value), ship = num(f.ship.value), cost = num(f.cost.value);
+  document.getElementById("amountLabel").textContent = labels[f.mode.value];
+  if (!(amount > 0) || !(ship >= 0) || !(cost >= 0)) return out.replaceChildren();
+  const price = f.mode.value === "price" ? amount : priceFor(amount, c, ship);
+  const rows = price > 0 ? [[w.price, money(price)], [w.fee, two(fee(price, c))], [ship ? w.totalShip : w.total, two(fee(price, c).map((x) => price + x + ship))], [w.you, money(price)]] : [[w.low, ""]];
+  if (cost && price > 0) rows.push([w.profit, money(price - cost)]);
+  out.replaceChildren(...rows.flatMap(([a, b]) => { const dt = document.createElement("dt"), dd = document.createElement("dd"); dt.textContent = a; dd.textContent = b; return [dt, dd]; }));
+}
+f.addEventListener("input", show); show();
+</script>
+</body>
+</html>
