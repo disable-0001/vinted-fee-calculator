@@ -56,7 +56,7 @@ ${table(t.ah, countries.map((c) => [`<a href="${src(c)}">${esc(name.of(c))}</a>`
 ${t.faq.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${esc(a)}</p>`).join("\n")}
 <ul><li><a href="${local}tools/vinted-fee-calculator">${esc(t.l1)}</a></li><li><a href="${local}tools/marketplace-fee-index">${esc(t.l2)}</a></li><li><a href="${local}platforms/vinted">${esc(t.l3)}</a></li><li><a href="https://github.com/disable-0001/reseller-inventory-tracker${["de", "es", "fr", "it", "pl"].includes(l) ? `/blob/main/README.${l}.md` : ""}">${esc(t.l4)}</a></li><li><a href="${REPO}/blob/main/vinted-fees.csv">${esc(t.l5)}</a></li></ul>
 </main>
-<footer><p>${esc(t.who).replace("RestocksAIO", `<a href="${local}">RestocksAIO</a>`)} <a href="${REPO}">GitHub</a></p></footer>
+<footer><p>${esc(t.who).replace("RestocksAIO", `<a href="${l === "en" ? R : R + l}">RestocksAIO</a>`)} <a href="${REPO}">GitHub</a></p></footer>
 <script type="module">
 import { FEES, fee, priceFor } from "${up || "./"}fees.js";
 const f = document.getElementById("f"), out = document.getElementById("out"), w = ${json(t.w)}, labels = ${json({ price: t.price, total: t.total })};
